@@ -1,27 +1,26 @@
-![Falkin Arrabat • Student developer interested in robotics, cybersecurity and programming](header.svg)
+![Falkin Arrabat · Systems, security and machine learning](studio.jpg)
 
-I’m a student who likes working backwards from a measurement. When a robot stops for three seconds, did the controller pause, did the sensor miss a reading, or did the computer get busy? My projects explore different parts of that question.
+I’m **Falkin**, a student programmer interested in cybersecurity, signal processing and robotics. I like building small experiments where you can change one setting and see exactly why the result changes.
+
+## Try in your browser
+
+| [![EchoAtlas audio lab](https://raw.githubusercontent.com/prottete/echoatlas/main/cover.jpg)](https://prottete.github.io/echoatlas/) | [![Traceglass investigation workbench](https://raw.githubusercontent.com/prottete/traceglass/main/cover.jpg)](https://prottete.github.io/traceglass/) |
+| :--- | :--- |
+| **[EchoAtlas ↗](https://prottete.github.io/echoatlas/)** · [Source](https://github.com/prottete/echoatlas) | **[Traceglass ↗](https://prottete.github.io/traceglass/)** · [Source](https://github.com/prottete/traceglass) |
+| Listen to a falling tone and see why a classifier calls it a rising one. Change the neighbor count or train it on your own clips. | Investigate a simulated sign-in incident. Shorten the time window by a minute and work out why one account disappears. |
+
+Both demos start with synthetic data. Files you open are processed in your browser.
 
 ## Systems and automation
 
-Two tools collect evidence. Two more explore how to review it.
+| Project | Experiment |
+| --- | --- |
+| [RelayCrew](https://github.com/prottete/relaycrew) · Python, Ollama | Give two specialist agents five findings. See what happens when a model invents a reference. |
+| [Switchyard](https://github.com/prottete/switchyard-n8n) · n8n | Route the same findings through six workflow nodes and quarantine a conflicting duplicate. |
+| [KernelScope](https://github.com/prottete/kernelscope) · Linux, Python | Compare two 98% CPU peaks and see why only one triggers a finding. |
+| [Eventloom](https://github.com/prottete/eventloom) · Python, JSON Lines | Check a sign-in sequence at the exact edge of a rolling window. |
+| [Driftcheck](https://github.com/prottete/driftcheck) · Python | Detect a calibration edit that leaves the file size unchanged. |
 
-| Project | Experiment | Stack |
-| --- | --- | --- |
-| [RelayCrew](https://github.com/prottete/relaycrew) | Send five findings to two specialist agents. See what happens when a model invents a reference. | Python · Optional Ollama |
-| [Switchyard](https://github.com/prottete/switchyard-n8n) | Route the same findings through six n8n nodes. Quarantine a conflicting duplicate. | n8n · JavaScript |
-| [KernelScope](https://github.com/prottete/kernelscope) | Compare two 98% CPU peaks and see why only one triggers a finding. | Linux · Python |
-| [Eventloom](https://github.com/prottete/eventloom) | Shorten a five-minute window by one second and see which sign-in pattern disappears. | Python · JSON Lines |
+## Signals and robotics
 
-## Robotics and signals
-
-| Project | Experiment | Stack |
-| --- | --- | --- |
-| [Rover Replay](https://github.com/prottete/rover-replay) | Scrub a 61-metre route and jump to the two stops. | JavaScript · SVG |
-| [Armplot](https://github.com/prottete/armplot) | Trace a figure eight and compare two elbow positions for the same target. | JavaScript · SVG |
-| [Foldscope](https://github.com/prottete/foldscope) | Make a sine wave disappear by sampling at exactly the wrong time. | JavaScript · Canvas |
-| [Driftcheck](https://github.com/prottete/driftcheck) | Change a calibration value without changing file size and check the resulting report. | Python · SHA-256 |
-
-## Next experiment
-
-I want to collect a real rover trace alongside Linux resource measurements, then check whether the stops line up with sustained CPU load. The current examples use synthetic data.
+[Foldscope](https://github.com/prottete/foldscope) explores how sampling can make a sine wave disappear. [Rover Replay](https://github.com/prottete/rover-replay) lets you scrub through a 61-metre route and inspect two stops. In [Armplot](https://github.com/prottete/armplot), you can trace the same figure eight with two different elbow positions.
